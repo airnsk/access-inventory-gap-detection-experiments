@@ -1,0 +1,33 @@
+{
+  "overall": {
+    "cases": 100,
+    "correct_presence": 99,
+    "correct_list": 98
+  },
+  "by_expected_count": {
+    "0": {
+      "cases": 40,
+      "correct_presence": 39,
+      "correct_list": 39
+    },
+    "1": {
+      "cases": 40,
+      "correct_presence": 40,
+      "correct_list": 39
+    },
+    "2": {
+      "cases": 10,
+      "correct_presence": 10,
+      "correct_list": 10
+    },
+    "3": {
+      "cases": 10,
+      "correct_presence": 10,
+      "correct_list": 10
+    }
+  },
+  "q_counts": {
+    "0": 39,
+    "1": 61
+  }
+}
