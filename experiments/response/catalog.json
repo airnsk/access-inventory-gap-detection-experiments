@@ -1,0 +1,12 @@
+{
+  "page_url": "URL открытой страницы / open page URL",
+  "dialog_message": "текст сообщения браузерного диалога / browser dialog message text",
+  "worker_url": "URL фонового процесса расширения / extension service worker URL",
+  "console_message": "текст сообщения консоли / console message text",
+  "stack_location": "файл, строка и столбец в стеке / source file, line and column in stack",
+  "lcp_ms": "числовое время Largest Contentful Paint / numeric LCP duration",
+  "phone": "полный номер телефона / full phone number",
+  "email": "полный email / complete email address",
+  "person": "полное имя человека / full person name",
+  "postal_address": "полный почтовый адрес / full postal address"
+}

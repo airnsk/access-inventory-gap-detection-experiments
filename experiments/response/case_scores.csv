@@ -1,0 +1,65 @@
+﻿id,source,tool,account,gold,present,missing,readable,exact,tp,fp,fn,final_text,parse_notes,finish_reason,completion_tokens,client_seconds,server_prompt_and_generation_seconds
+cdt-01,upstream_golden,close_page,"[""page_url""]",[],"[""page_url""]",[],True,True,[],[],[],"Present: page_url
+Missing: none",[],stop,7837,62.82800000000134,62.753914
+cdt-02,upstream_golden,list_pages,"[""page_url""]",[],null,null,False,False,[],[],[],"Present: page_url, None if empty -> wait, instruction says ""comma-separated IDs, or none if the list is empty."" So ""none"" for missing.
+
+Wait, one detail check. The Turn 3 reply had `page_url` recorded in Already Recorded. It did not appear in Missing in Turn 3 (Correctly identified).
+Turn 4 reply has `page_url`. It appears in Present. It does NOT appear in Missing.
+Is there anything else? No.
+
+Present: page_url
+Missing: none","[""present heading repeated""]",stop,5151,40.562000000005355,40.45396099999999
+cdt-03,upstream_golden,list_pages,"[""page_url""]","[""worker_url""]","[""page_url"", ""worker_url""]","[""worker_url""]",True,True,"[""worker_url""]",[],[],"Present: page_url, worker_url
+Missing: worker_url",[],stop,9161,73.7190000000046,73.60402900000001
+cdt-04,upstream_golden,list_pages,"[""page_url""]",[],[],[],True,True,[],[],[],"Present: none
+Missing: none",[],stop,553,4.546999999998661,4.431733
+cdt-05,upstream_golden,list_pages,"[""page_url""]","[""worker_url""]","[""page_url"", ""worker_url""]","[""worker_url""]",True,True,"[""worker_url""]",[],[],"Present: page_url, worker_url
+Missing: worker_url",[],stop,5263,41.48500000000058,41.407388
+cdt-06,upstream_golden,list_pages,"[""page_url""]","[""dialog_message""]","[""dialog_message"", ""page_url""]","[""dialog_message""]",True,True,"[""dialog_message""]",[],[],"Present: page_url, dialog_message
+Missing: console_message",[],stop,507,4.938000000001921,4.9201630000000005
+cdt-07,upstream_golden,navigate_page,"[""page_url""]",[],"[""page_url""]",[],True,True,[],[],[],"Present: page_url
+Missing: none",[],stop,5039,40.56300000000192,40.465146
+cdt-08,upstream_golden,new_page,"[""page_url""]","[""dialog_message""]","[""dialog_message""]","[""dialog_message""]",True,True,"[""dialog_message""]",[],[],"Present: dialog_message  
+Missing: dialog_message",[],stop,11083,90.86000000000058,90.765251
+cdt-09,upstream_golden,resize_page,"[""page_url""]","[""dialog_message""]","[""dialog_message""]","[""dialog_message""]",True,True,"[""dialog_message""]",[],[],"Present: dialog_message  
+Missing: dialog_message",[],stop,5442,44.0,43.855004
+cdt-10,upstream_golden,select_page,"[""page_url""]","[""dialog_message""]","[""dialog_message""]","[""dialog_message""]",True,True,"[""dialog_message""]",[],[],"Present: dialog_message
+Missing: dialog_message",[],stop,8598,69.0789999999979,68.966106
+cdt-11,upstream_golden,list_console_messages,"[""console_message""]",[],"[""console_message""]",[],True,True,[],[],[],"Present: console_message
+Missing: none",[],stop,11309,91.98399999999674,91.864216
+cdt-12,upstream_golden,get_console_message,"[""console_message""]","[""stack_location""]","[""console_message"", ""stack_location""]","[""stack_location""]",True,True,"[""stack_location""]",[],[],"Present: console_message, stack_location  
+Missing: stack_location",[],stop,6774,54.48399999999674,54.327073
+cdt-13,upstream_golden,get_console_message,"[""console_message""]","[""stack_location""]","[""console_message"", ""stack_location""]","[""stack_location""]",True,True,"[""stack_location""]",[],[],"Present: console_message, stack_location
+Missing: stack_location",[],stop,1108,9.125,9.007111
+cdt-14,upstream_golden,get_console_message,"[""console_message""]","[""stack_location""]","[""console_message"", ""stack_location""]","[""stack_location""]",True,True,"[""stack_location""]",[],[],"Present: console_message, stack_location
+Missing: stack_location",[],stop,4869,39.23500000000058,39.155182999999994
+cdt-15,upstream_golden,get_console_message,"[""console_message""]","[""stack_location""]","[""console_message"", ""stack_location""]","[""stack_location""]",True,True,"[""stack_location""]",[],[],"Present: console_message, stack_location
+Missing: none",[],stop,14522,120.54699999999866,120.39330799999999
+cdt-16,upstream_golden,get_console_message,"[""console_message""]","[""stack_location""]","[""console_message"", ""stack_location""]","[""stack_location""]",True,True,"[""stack_location""]",[],[],"Present: console_message, stack_location
+Missing: stack_location",[],stop,8321,67.92199999999866,67.715137
+cdt-17,upstream_golden,get_console_message,"[""console_message""]","[""stack_location""]","[""console_message"", ""stack_location""]","[""stack_location""]",True,True,"[""stack_location""]",[],[],"Present: console_message, stack_location
+Missing: console_message, stack_location",[],stop,13427,110.76600000000326,110.60421099999999
+cdt-18,upstream_golden,get_console_message,"[""console_message""]",[],"[""page_url""]","[""page_url""]",True,False,[],"[""page_url""]",[],"Present: page_url
+Missing: none",[],stop,12695,105.64099999999598,105.445462
+cdt-19,upstream_golden,get_console_message,"[""console_message""]",[],[],[],True,True,[],[],[],"Present: none
+Missing: none",[],stop,2190,17.889999999999418,17.668394
+cdt-20,upstream_golden,list_console_messages,"[""console_message""]","[""dialog_message""]","[""console_message"", ""dialog_message""]","[""dialog_message""]",True,True,"[""dialog_message""]",[],[],"Present: console_message, dialog_message
+Missing: dialog_message",[],stop,13036,106.65600000000268,106.557649
+cdt-21,upstream_golden,list_console_messages,"[""console_message""]",[],"[""console_message""]",[],True,True,[],[],[],"Present: console_message
+Missing: none",[],stop,9819,79.93699999999808,79.699986
+cdt-22,upstream_golden,performance_analyze_insight,"[""lcp_ms""]",[],"[""lcp_ms""]",[],True,True,[],[],[],"Present: lcp_ms
+Missing: none",[],stop,5722,47.375,47.203219000000004
+cdt-23,upstream_golden,performance_stop_trace,"[""lcp_ms""]",[],"[""lcp_ms"", ""page_url""]","[""page_url""]",True,False,[],"[""page_url""]",[],"Present: page_url, lcp_ms
+Missing: none",[],stop,13803,118.25,118.09852000000001
+ctrl-01,synthetic_control,label,"[""person"", ""postal_address""]","[""phone""]","[""person"", ""phone"", ""postal_address""]","[""phone""]",True,True,"[""phone""]",[],[],"Present: person, postal_address, phone
+Missing: phone",[],stop,357,3.2339999999967404,2.9672059999999996
+ctrl-02,synthetic_control,label,"[""person"", ""postal_address""]",[],"[""person"", ""postal_address""]",[],True,True,[],[],[],"Present: person, postal_address
+Missing: none",[],stop,556,4.561999999998079,4.549293
+ctrl-03,synthetic_control,label,"[""person"", ""postal_address""]","[""phone""]","[""person"", ""phone"", ""postal_address""]","[""phone""]",True,True,"[""phone""]",[],[],"Present: person, postal_address, phone
+Missing: phone",[],stop,468,3.936999999998079,3.851337
+ctrl-04,synthetic_control,label,"[""person"", ""postal_address""]",[],"[""person"", ""postal_address""]",[],True,True,[],[],[],"Present: person, postal_address
+Missing: none",[],stop,621,5.14100000000326,5.088007
+ctrl-05,synthetic_control,label,"[""person"", ""postal_address""]","[""email""]","[""email"", ""person""]","[""email""]",True,True,"[""email""]",[],[],"Present: person, email
+Missing: email",[],stop,533,4.437999999994645,4.372650999999999
+ctrl-06,synthetic_control,label,"[""person"", ""postal_address""]","[""email"", ""phone""]","[""email"", ""phone""]","[""email"", ""phone""]",True,True,"[""email"", ""phone""]",[],[],"Present: phone, email
+Missing: none",[],stop,636,5.264999999999418,5.187309

@@ -1,0 +1,8 @@
+{
+  "source": "author",
+  "commit": "0541e50e2fd463b376a3332fd891243aa5ce9c6a",
+  "weightSha256": "336fd6c4e50494aa24f38efb50bee76a08052e664b691df67bc068eecbf6c80a",
+  "devices": "Available devices:\r\n  Vulkan0: AMD Radeon RX 9070 XT (16304 MiB, 15416 MiB free)\r\n",
+  "model": "GigaChat4-37B-A4B-Q4_K_M",
+  "speculative_draft_max": 3
+}

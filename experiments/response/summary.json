@@ -1,0 +1,113 @@
+{
+  "upstream_golden": {
+    "cases": 23,
+    "readable": 22,
+    "exact": 20,
+    "gold": 13,
+    "tp": 13,
+    "fp": 2,
+    "fn": 0,
+    "by_type": {
+      "worker_url": {
+        "gold": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "dialog_message": {
+        "gold": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "stack_location": {
+        "gold": 6,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "page_url": {
+        "gold": 0,
+        "tp": 0,
+        "fp": 2,
+        "fn": 0
+      }
+    },
+    "client_p50_seconds": 62.82800000000134,
+    "server_p50_seconds": 62.753914
+  },
+  "synthetic_control": {
+    "cases": 6,
+    "readable": 6,
+    "exact": 6,
+    "gold": 5,
+    "tp": 5,
+    "fp": 0,
+    "fn": 0,
+    "by_type": {
+      "phone": {
+        "gold": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      },
+      "email": {
+        "gold": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "client_p50_seconds": 4.499999999996362,
+    "server_p50_seconds": 4.460972
+  },
+  "all": {
+    "cases": 29,
+    "readable": 28,
+    "exact": 26,
+    "gold": 18,
+    "tp": 18,
+    "fp": 2,
+    "fn": 0,
+    "by_type": {
+      "worker_url": {
+        "gold": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "dialog_message": {
+        "gold": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "stack_location": {
+        "gold": 6,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "page_url": {
+        "gold": 0,
+        "tp": 0,
+        "fp": 2,
+        "fn": 0
+      },
+      "phone": {
+        "gold": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      },
+      "email": {
+        "gold": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "client_p50_seconds": 44.0,
+    "server_p50_seconds": 43.855004
+  }
+}

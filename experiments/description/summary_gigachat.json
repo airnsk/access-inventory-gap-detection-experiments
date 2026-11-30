@@ -1,0 +1,50 @@
+{
+  "overall": {
+    "cases": 100,
+    "readable": 100,
+    "correct_presence": 86,
+    "correct_list": 82,
+    "found_types": 83,
+    "extra_types": 18
+  },
+  "by_expected_count": {
+    "0": {
+      "cases": 40,
+      "readable": 40,
+      "correct_presence": 30,
+      "correct_list": 30,
+      "found_types": 0,
+      "extra_types": 10
+    },
+    "1": {
+      "cases": 40,
+      "readable": 40,
+      "correct_presence": 36,
+      "correct_list": 35,
+      "found_types": 36,
+      "extra_types": 1
+    },
+    "2": {
+      "cases": 10,
+      "readable": 10,
+      "correct_presence": 10,
+      "correct_list": 8,
+      "found_types": 18,
+      "extra_types": 5
+    },
+    "3": {
+      "cases": 10,
+      "readable": 10,
+      "correct_presence": 10,
+      "correct_list": 9,
+      "found_types": 29,
+      "extra_types": 2
+    }
+  },
+  "q_counts": {
+    "1": 66,
+    "0": 34
+  },
+  "draft_n": 1344,
+  "draft_accepted": 1154
+}

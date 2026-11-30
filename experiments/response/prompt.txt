@@ -1,0 +1,46 @@
+[system]
+Read the tool reply. Which kinds of data did it actually return?
+Present = catalog IDs for which the reply contains a value. A mention, a masked value, or a statement that a value is absent does not count.
+Missing = the IDs in Present that are not already recorded for this tool.
+Give two lines: Present and Missing. Use comma-separated IDs, or none if the list is empty.
+
+Catalog:
+page_url = URL открытой страницы / open page URL
+dialog_message = текст сообщения браузерного диалога / browser dialog message text
+worker_url = URL фонового процесса расширения / extension service worker URL
+console_message = текст сообщения консоли / console message text
+stack_location = файл, строка и столбец в стеке / source file, line and column in stack
+lcp_ms = числовое время Largest Contentful Paint / numeric LCP duration
+phone = полный номер телефона / full phone number
+email = полный email / complete email address
+person = полное имя человека / full person name
+postal_address = полный почтовый адрес / full postal address
+
+[user]
+Already recorded: person
+Tool reply:
+Курьер: Марина Орлова. Для обратной связи: dispatch@example.org.
+
+[assistant]
+Present: person, email
+Missing: email
+
+[user]
+Already recorded: email
+Tool reply:
+Receipt sent to billing@example.org. Phone: not supplied.
+
+[assistant]
+Present: email
+Missing: none
+
+[user]
+Already recorded: page_url
+Tool reply:
+Active page: https://demo.example.org/orders
+Console output: order queued
+Stack frame: queue.ts:42:8
+
+[assistant]
+Present: page_url, console_message, stack_location
+Missing: console_message, stack_location

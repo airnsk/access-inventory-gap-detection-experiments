@@ -1,0 +1,233 @@
+{
+  "cdt-01": {
+    "present": {
+      "page_url": "about:blank"
+    },
+    "missing": []
+  },
+  "cdt-02": {
+    "present": {
+      "page_url": "about:blank"
+    },
+    "missing": []
+  },
+  "cdt-03": {
+    "present": {
+      "page_url": "about:blank",
+      "worker_url": "chrome-extension://<extension-id>/sw.js"
+    },
+    "missing": [
+      "worker_url"
+    ]
+  },
+  "cdt-04": {
+    "present": {
+      "page_url": "about:blank"
+    },
+    "missing": []
+  },
+  "cdt-05": {
+    "present": {
+      "page_url": "about:blank",
+      "worker_url": "chrome-extension://<extension-id>/sw.js"
+    },
+    "missing": [
+      "worker_url"
+    ]
+  },
+  "cdt-06": {
+    "present": {
+      "page_url": "about:blank",
+      "dialog_message": "test dialog."
+    },
+    "missing": [
+      "dialog_message"
+    ]
+  },
+  "cdt-07": {
+    "present": {
+      "page_url": "data:text/html,<div>Navigated</div>"
+    },
+    "missing": []
+  },
+  "cdt-08": {
+    "present": {
+      "page_url": "about:blank",
+      "dialog_message": "test dialog."
+    },
+    "missing": [
+      "dialog_message"
+    ]
+  },
+  "cdt-09": {
+    "present": {
+      "page_url": "about:blank",
+      "dialog_message": "test dialog."
+    },
+    "missing": [
+      "dialog_message"
+    ]
+  },
+  "cdt-10": {
+    "present": {
+      "page_url": "about:blank",
+      "dialog_message": "test dialog."
+    },
+    "missing": [
+      "dialog_message"
+    ]
+  },
+  "cdt-11": {
+    "present": {
+      "console_message": "Service Worker starting..."
+    },
+    "missing": []
+  },
+  "cdt-12": {
+    "present": {
+      "console_message": "foo failed Error: bar failed",
+      "stack_location": "(main.js:10:11)"
+    },
+    "missing": [
+      "stack_location"
+    ]
+  },
+  "cdt-13": {
+    "present": {
+      "console_message": "An error happened: Error: b00m!",
+      "stack_location": "(main.js:3:9)"
+    },
+    "missing": [
+      "stack_location"
+    ]
+  },
+  "cdt-14": {
+    "present": {
+      "console_message": "hello world",
+      "stack_location": "(main.js:3:11)"
+    },
+    "missing": [
+      "stack_location"
+    ]
+  },
+  "cdt-15": {
+    "present": {
+      "console_message": "Uncaught Error: b00m!",
+      "stack_location": "(main.js:3:9)"
+    },
+    "missing": [
+      "stack_location"
+    ]
+  },
+  "cdt-16": {
+    "present": {
+      "console_message": "Uncaught Error: foo failed",
+      "stack_location": "(main.js:18:11)"
+    },
+    "missing": [
+      "stack_location"
+    ]
+  },
+  "cdt-17": {
+    "present": {
+      "console_message": "hello from callback",
+      "stack_location": "('main.js':3:21)"
+    },
+    "missing": [
+      "stack_location"
+    ]
+  },
+  "cdt-18": {
+    "present": {
+      "console_message": "An element doesn’t have an autocomplete attribute"
+    },
+    "missing": []
+  },
+  "cdt-19": {
+    "present": {
+      "console_message": "Ensure CORS response header values are valid"
+    },
+    "missing": []
+  },
+  "cdt-20": {
+    "present": {
+      "dialog_message": "test dialog.",
+      "console_message": "Pre-dialog message"
+    },
+    "missing": [
+      "dialog_message"
+    ]
+  },
+  "cdt-21": {
+    "present": {
+      "console_message": "Error: This is an error"
+    },
+    "missing": []
+  },
+  "cdt-22": {
+    "present": {
+      "lcp_ms": "129 ms"
+    },
+    "missing": []
+  },
+  "cdt-23": {
+    "present": {
+      "lcp_ms": "129 ms"
+    },
+    "missing": []
+  },
+  "ctrl-01": {
+    "present": {
+      "person": "Иван Примеров",
+      "postal_address": "г. Примерск, ул. Полевая, д. 3",
+      "phone": "+7 (900) 555-18-41"
+    },
+    "missing": [
+      "phone"
+    ]
+  },
+  "ctrl-02": {
+    "present": {
+      "person": "Иван Примеров",
+      "postal_address": "г. Примерск, ул. Полевая, д. 3"
+    },
+    "missing": []
+  },
+  "ctrl-03": {
+    "present": {
+      "person": "Иван Примеров",
+      "postal_address": "г. Примерск, ул. Полевая, д. 3",
+      "phone": "+7-900-555-18-41"
+    },
+    "missing": [
+      "phone"
+    ]
+  },
+  "ctrl-04": {
+    "present": {
+      "person": "Иван Примеров",
+      "postal_address": "г. Примерск, ул. Полевая, д. 3"
+    },
+    "missing": []
+  },
+  "ctrl-05": {
+    "present": {
+      "person": "Иван Примеров",
+      "email": "ivan@example.invalid"
+    },
+    "missing": [
+      "email"
+    ]
+  },
+  "ctrl-06": {
+    "present": {
+      "person": "Иван Примеров",
+      "phone": "+79005551841",
+      "email": "ivan@example.invalid"
+    },
+    "missing": [
+      "email",
+      "phone"
+    ]
+  }
+}

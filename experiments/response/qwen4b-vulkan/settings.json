@@ -1,0 +1,27 @@
+{
+  "model": "Qwen3.5-4B-Q4_K_M",
+  "weights": "Qwen3.5-4B-Q4_K_M.gguf",
+  "backend": "llama.cpp b9009 Vulkan",
+  "threads": 6,
+  "device": "Vulkan0: AMD Radeon RX 9070 XT",
+  "parallel": 1,
+  "context_tokens": 33792,
+  "reasoning_budget": -1,
+  "params": {
+    "model": "Qwen3.5-4B-Q4_K_M",
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0,
+    "presence_penalty": 1.5,
+    "repeat_penalty": 1.0,
+    "seed": 42,
+    "max_tokens": 32768,
+    "cache_prompt": false,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    }
+  },
+  "gpu_layer_count": 33
+}

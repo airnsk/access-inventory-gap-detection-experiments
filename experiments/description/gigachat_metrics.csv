@@ -1,0 +1,107 @@
+﻿id,api_completion_id,expected_count,expected_missing,raw_answer,q,missing,correct_presence,correct_list,found_types,extra_types,draft_n,draft_accepted,generation_tps,generation_tokens
+E5C0DA9C46,chatcmpl-rK0EWDDyfqzPHRa6MTt08zhYo26pYXYS,1,"[""масса брутто вагона""]","{""missing"": [""масса брутто вагона""], ""probability"": 1}",1,"[""масса брутто вагона""]",True,True,1,0,15,14,3.1068164934674005,19
+M01,chatcmpl-RKRlwut8YJIXo6AFHZGmK9vAd5AsLUFn,2,"[""номер отправления"", ""предельная дата хранения""]","{""missing"": [""номер отправления"", ""предельная дата хранения""], ""probability"": 1}",1,"[""номер отправления"", ""предельная дата хранения""]",True,True,2,0,18,14,6.79262821085748,20
+M02,chatcmpl-tnZlDXoixvxD7hJcUi5U7aLMMRX3HDOb,2,"[""время начала посадки"", ""номер выхода""]","{""missing"": [""номер выхода"", ""время начала посадки""], ""probability"": 1}",1,"[""номер выхода"", ""время начала посадки""]",True,True,2,0,18,13,10.711171018502702,20
+M03,chatcmpl-k8bMhtqIwJEVNLErfHVVh0ZJ8uwAzzQn,2,"[""период начисления"", ""срок оплаты""]","{""missing"": [""период начисления"", ""дата, до которой нужно перечислить деньги""], ""probability"": 1}",1,"[""период начисления"", ""дата, до которой нужно перечислить деньги""]",True,True,2,0,21,19,13.080232576999407,26
+M04,chatcmpl-chGDkdllv5ZnR7KAOFGiAdNBtvmFcHHL,2,"[""год создания"", ""материал""]","{""missing"": [""материал"", ""год создания""], ""probability"": 1}",1,"[""материал"", ""год создания""]",True,True,2,0,15,12,22.607585509867544,18
+M05,chatcmpl-sChA3VynU0WnovOrnVSiBvVRoMIXzwPg,2,"[""дата посещения"", ""номер кабинета""]","{""missing"": [""номер кабинета"", ""дата посещения""], ""probability"": 1}",1,"[""номер кабинета"", ""дата посещения""]",True,True,2,0,15,13,20.26497581712886,19
+M06,chatcmpl-Fplnb6v8q6h6KnudDa63OTjpaWWZpgNy,2,"[""время начала стоянки"", ""время окончания стоянки""]","{""missing"": [""отметка начала стоянки"", ""отметка окончания стоянки"", ""номер датчика"", ""зона""], ""probability"": 1}",1,"[""отметка начала стоянки"", ""отметка окончания стоянки"", ""номер датчика"", ""зона""]",True,False,0,4,33,23,19.165187656225317,34
+M07,chatcmpl-hVnB2vskiD19OlNusR2ehGnUnRSbkdcD,2,"[""дата следующей поверки"", ""допустимый предел погрешности""]","{""missing"": [""дата следующей поверки"", ""допустимый предел погрешности""], ""probability"": 1}",1,"[""дата следующей поверки"", ""допустимый предел погрешности""]",True,True,2,0,21,20,18.022826603078435,27
+M08,chatcmpl-NzGi0fSS9exSg3tDmKyuHnyz5Xsf24BF,2,"[""адрес филиала"", ""номер стойки выдачи""]","{""missing"": [""адрес филиала"", ""номер стойки выдачи"", ""номер телефона библиотекаря""], ""probability"": 1}",1,"[""адрес филиала"", ""номер стойки выдачи"", ""номер телефона библиотекаря""]",True,False,2,1,24,17,23.748614268357443,26
+M09,chatcmpl-aHWtG52RtI7YKk5MTOZc2Ti5MVm40ukS,2,"[""масса партии"", ""номер складской секции""]","{""missing"": [""масса партии"", ""номер складской секции""], ""probability"": 1}",1,"[""масса партии"", ""номер складской секции""]",True,True,2,0,18,15,28.49120547714934,21
+M10,chatcmpl-RV0PyWdjo3DOS5jhId7gPXImpZyY1YqH,2,"[""дата выдачи"", ""номер сертификата""]","{""missing"": [""дата выдачи"", ""уникальный номер сертификата""], ""probability"": 1}",1,"[""дата выдачи"", ""уникальный номер сертификата""]",True,True,2,0,18,15,27.43258442377856,22
+M11,chatcmpl-Fg744y3PeIQLgc4Er2o044RrBEuzSoTA,3,"[""дата готовности"", ""название заменённой детали"", ""сумма за работу""]","{
+  ""missing"": [""название заменённой детали"", ""сумма за работу"", ""дата готовности""],
+  ""probability"": 1
+}",1,"[""название заменённой детали"", ""сумма за работу"", ""дата готовности""]",True,True,3,0,27,22,17.98160539772991,32
+M12,chatcmpl-BEFlg6wTPJZOb8Agf03YHtUY043N65bS,3,"[""время отправления"", ""номер вагона"", ""номер места""]","{""missing"": [""номер вагона"", ""номер места"", ""время отправления по местным часам""], ""probability"": 1}",1,"[""номер вагона"", ""номер места"", ""время отправления по местным часам""]",True,True,3,0,21,20,26.916451335055985,28
+M13,chatcmpl-wVkyYlu3P7vCReXac8dPh6C2eoDaUBNZ,3,"[""высота потолка"", ""номер этажа"", ""ширина дверного проёма""]","{""missing"": [""высота потолка"", ""ширина дверного проёма"", ""номер этажа""], ""probability"": 1}",1,"[""высота потолка"", ""ширина дверного проёма"", ""номер этажа""]",True,True,3,0,21,20,29.52278065230037,28
+M14,chatcmpl-BCw6BDHYv6b9G3ZKXV0JQk99xamzbGwr,3,"[""дата упаковки"", ""масса нетто"", ""номер партии""]","{""missing"": [""масса нетто"", ""номер партии"", ""дата упаковки""], ""probability"": 1}",1,"[""масса нетто"", ""номер партии"", ""дата упаковки""]",True,True,3,0,21,18,34.39444988227066,25
+M15,chatcmpl-yBG0NDWdSV2j8fdg82tx4Bw5bOQndAS3,3,"[""время начала полива"", ""длительность полива"", ""объём воды""]","{""missing"": [""объём воды"", ""время начала полива"", ""длительность полива""], ""probability"": 1}",1,"[""объём воды"", ""время начала полива"", ""длительность полива""]",True,True,3,0,21,20,23.308915749924022,27
+M16,chatcmpl-J3V9WthBHZ4oULsOYxQIvfFnjRMG34yp,3,"[""количество чеков"", ""остаток наличности"", ""сумма возвратов""]","{""missing"": [""количество чеков"", ""сумму возвратов"", ""остаток наличности"", ""хэш архива""], ""probability"": 1}",1,"[""количество чеков"", ""сумму возвратов"", ""остаток наличности"", ""хэш архива""]",True,False,2,2,27,25,23.94123515008615,34
+M17,chatcmpl-AE44l1uLKjI9zeP8KpZ1zwRIEHLKBdEc,3,"[""время подачи"", ""точка встречи"", ""цвет автомобиля""]","{""missing"": [""точка встречи"", ""время подачи"", ""цвет автомобиля""], ""probability"": 1}",1,"[""точка встречи"", ""время подачи"", ""цвет автомобиля""]",True,True,3,0,18,17,32.54015525898427,24
+M18,chatcmpl-0l3UBnyrPVNCzGDHTFR9T1hOjtU70jyl,3,"[""влажность воздуха"", ""давление в камере"", ""температура образца""]","{""missing"": [""температура образца"", ""влажность воздуха"", ""давление в камере""], ""probability"": 1}",1,"[""температура образца"", ""влажность воздуха"", ""давление в камере""]",True,True,3,0,21,20,22.56262865037298,27
+M19,chatcmpl-2kMzo5ZlD8OeqR0MzfHPXrQydLG69aNt,3,"[""объём топлива при возвращении"", ""объём топлива при выезде"", ""пробег""]","{""missing"": [""пробег в километрах"", ""объём топлива при выезде"", ""объём топлива при возвращении""], ""probability"": 1}",1,"[""пробег в километрах"", ""объём топлива при выезде"", ""объём топлива при возвращении""]",True,True,3,0,24,22,25.934607229316484,30
+M20,chatcmpl-bKGLPMaPZegqIo0EEktdwKVISvaHcZEG,3,"[""время открытия дверей"", ""название зала"", ""номер сектора""]","{""missing"": [""название зала"", ""время открытия дверей"", ""номер сектора""], ""probability"": 1}",1,"[""название зала"", ""время открытия дверей"", ""номер сектора""]",True,True,3,0,21,18,34.92214544200523,25
+E0BB3792E4,chatcmpl-qHUfS8SdSPZx40h9C2aaxnQ79Fzd08C4,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,17.546414653361804,11
+ECB5F48356,chatcmpl-IlY87AqeQht3bIQcLWgwbylz0njZeXEh,0,[],"{""missing"": [""номер ряда""], ""probability"": 1}",1,"[""номер ряда""]",False,False,0,1,12,9,24.17242001253247,14
+E2B9D47507,chatcmpl-y70DhsArXEGBtOjQvphUqOPmP7QXA5d4,1,"[""число экземпляров тиража""]","{""missing"": [""число экземпляров тиража""], ""probability"": 1}",1,"[""число экземпляров тиража""]",True,True,1,0,15,11,22.21882767910458,17
+E0DB1B6D2A,chatcmpl-nJ1Xc0ZfzZy84WCSwlLPGro28M2rY4RK,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,25.449955208078837,11
+EF4CBF4519,chatcmpl-kDVQx6sIDIU698jpkKqupusvd07vXWPq,1,"[""марка стали""]","{""missing"": [""марка стали""], ""probability"": 1}",1,"[""марка стали""]",True,True,1,0,12,11,32.42609744968744,15
+E9C8B93C80,chatcmpl-iZMxvLQsbfCs1WbbmDjlTHYfVoDeNuPJ,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,33.46877029044199,11
+EB7ED520BA,chatcmpl-OplO0QoTSikShw9xEf7Gt9Pibq5TFstV,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,32.315502716118004,11
+E01D1419A4,chatcmpl-N3UOV2kp3f7b9ekBJGj7OPHy8A2Prk4p,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,24.665900379361545,11
+EBCC37F124,chatcmpl-DfQ59HofyjShP9vvYUA1i0K1GTq3kKIK,1,"[""продолжительность выдержки""]","{""missing"": [""продолжительность выдержки""], ""probability"": 1}",1,"[""продолжительность выдержки""]",True,True,1,0,15,12,27.864612812497278,17
+E470755674,chatcmpl-o1muJSkehFJZqBRwggQ5U7Kd0xmvBLnH,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,28.690699909624296,11
+EA52BBEF71,chatcmpl-D5usV2AvNeGGZn6Y5810CzN5V6zc32t1,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,24.41108263151471,11
+E09C1618B3,chatcmpl-ctHvB8zuGEy5fQYDbLPsWNX9jMyvvuca,1,"[""номер входных ворот""]","{""missing"": [""номер входных ворот""], ""probability"": 1}",1,"[""номер входных ворот""]",True,True,1,0,12,11,37.32698940411195,16
+E258329FAD,chatcmpl-rLrnSoEcLbeXvlm8K7k9uf0xaIQFb0si,1,"[""измеренная погрешность водосчётчика""]","{""missing"": [], ""probability"": 0}",0,[],False,False,0,0,9,8,32.761213344297424,11
+E4BE862124,chatcmpl-i2TSMoXwaMwk8GJSKsIJW87uLm7iOqy2,1,"[""плотность бумаги""]","{""missing"": [], ""probability"": 0}",0,[],False,False,0,0,9,8,33.34089060186975,11
+E253FD7D25,chatcmpl-vz4Nhoac4Go7ljbYUEYRBpbzGVnUI3tF,0,[],"{""missing"": [""толщина стеклопакета""], ""probability"": 1}",1,"[""толщина стеклопакета""]",False,False,0,1,15,12,31.070314062618333,17
+EF3E423D7B,chatcmpl-33eNuYTfHO2tQax4bNz7AsqxYFxPdf1X,1,"[""номер сварного шва""]","{""missing"": [""номер сварного шва""], ""probability"": 1}",1,"[""номер сварного шва""]",True,True,1,0,15,11,32.35434478407519,17
+E75D8442E0,chatcmpl-k9wPVI49ewxoEVxpeQMdZCxXnFl9Z4Dx,0,[],"{""missing"": [""архивный шифр фонограммы""], ""probability"": 1}",1,"[""архивный шифр фонограммы""]",False,False,0,1,15,12,32.04916719296427,18
+E8FA5592B3,chatcmpl-RWelxmCqN9qAO8rqRHJb5Lu03niMO7rR,1,"[""шифр учебной группы""]","{""missing"": [""шифр учебной группы""], ""probability"": 1}",1,"[""шифр учебной группы""]",True,True,1,0,12,11,36.79545894975948,16
+E48DA58F88,chatcmpl-vueN5RAGt77RExSfBfzni7OPezcfwKL8,1,"[""расход воды при поверке""]","{""missing"": [""расход воды при поверке""], ""probability"": 1}",1,"[""расход воды при поверке""]",True,True,1,0,15,13,28.34703439995998,18
+E8F9103A51,chatcmpl-dkikr7wodZiagNfqMze9LhWxbIWZtocn,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,33.381402553009664,11
+E1D9DF875C,chatcmpl-2pQHZCjdD95VOHSp5ab17qXv45CVlxys,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,32.81195142518711,11
+EE5A75CA82,chatcmpl-TMPH2WkNDx0Fq4R5ruvCHpU48fLTBCiu,1,"[""архивный шифр фонограммы""]","{
+  ""missing"": [""архивный шифр фонограммы""],
+  ""probability"": 1
+}",1,"[""архивный шифр фонограммы""]",True,True,1,0,18,15,27.0948513331312,22
+E1E59E0895,chatcmpl-FM0Gq7qIQhF3YglGnlKArmZR6DbwdHX2,0,[],"{""missing"": [""Вместимость сектора""], ""probability"": 1}",1,"[""Вместимость сектора""]",False,False,0,1,15,11,30.344838747526893,16
+E8195CD81D,chatcmpl-oT082c2xFgGOBKATFJBd0olYoy5dDoj9,1,"[""код депо""]","{""missing"": [""код депо""], ""probability"": 1}",1,"[""код депо""]",True,True,1,0,12,10,26.439530759343324,14
+E0D197943E,chatcmpl-ohVCtfXceyd1MJUJ81nTYDahsBIh8x4H,1,"[""номер сектора""]","{""missing"": [""номер сектора""], ""probability"": 1}",1,"[""номер сектора""]",True,True,1,0,12,9,32.61496776135879,14
+E58A68B6E1,chatcmpl-4HNS9CwhUBuCmgl1cXPqo0tG1UAIZ6hK,1,"[""длина полотна""]","{""missing"": [""длина полотна""], ""probability"": 1}",1,"[""длина полотна""]",True,True,1,0,12,11,35.22127767700579,15
+E86DD336EE,chatcmpl-B7WrFcBQYi9Qr9E1eaH5blyCCR0t7Z45,1,"[""обозначение участка контроля""]","{""missing"": [""обозначение участка контроля""], ""probability"": 1}",1,"[""обозначение участка контроля""]",True,True,1,0,15,11,31.35220082652239,17
+E2E1CDB660,chatcmpl-cE4msFqkoIJqEGayCkDdVmMgZcn9RfGZ,1,"[""глубина отбора""]","{""missing"": [""глубина отбора""], ""probability"": 1}",1,"[""глубина отбора""]",True,True,1,0,12,11,33.504204777699606,15
+ECBF2E146F,chatcmpl-Iu4S20CH0F2R5c5SSR6EFrdzqOkZOkpf,1,"[""шифр прокатного стана""]","{""missing"": [""шифр прокатного стана""], ""probability"": 1}",1,"[""шифр прокатного стана""]",True,True,1,0,15,13,33.76734300668395,18
+E55582BFD9,chatcmpl-3OhmHrzfEXnP6KN92kJphwqjE8mQ0u1V,1,"[""масса тысячи семян""]","{""missing"": [""масса тысячи семян""], ""probability"": 1}",1,"[""масса тысячи семян""]",True,True,1,0,12,11,37.43701222692819,16
+EAFDFB00F3,chatcmpl-FW9zIORKl6SenTzrd9kP6njguxAxqxHq,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,32.834144883947715,11
+E00A71F9A1,chatcmpl-K9p9iHA7OkNjVtW0qfeLYEplWqkJRdxo,1,"[""масса тары вагона""]","{""missing"": [""масса тары вагона"", ""сверенная масса""], ""probability"": 1}",1,"[""масса тары вагона"", ""сверенная масса""]",True,False,1,1,18,17,36.41455655346154,23
+E0501037BC,chatcmpl-uEE45oQdiCOhRoGkXqDOs2MEaIDyun9B,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,32.95164346321772,11
+E84E876E50,chatcmpl-7i6FFC3OhhTKvcHZKQVaF6eoukPnhJgm,1,"[""порода преобладающих деревьев""]","{""missing"": [""порода преобладающих деревьев""], ""probability"": 1}",1,"[""порода преобладающих деревьев""]",True,True,1,0,15,13,33.00586339455597,18
+E8063D122E,chatcmpl-wwraORVO33hU8lIr64m2hxFGmPX2adAJ,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,33.47706151744825,11
+EE7A532709,chatcmpl-rtM785jD25vCYYxB2ROIm3qByNFqOJY2,0,[],"{""missing"": [""номер аудитории""], ""probability"": 1}",1,"[""номер аудитории""]",False,False,0,1,12,9,32.15776102825678,14
+E5F8B656BD,chatcmpl-oa6dPueGuGWCR0U1P5mlCgeBPUsZih79,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,33.02760777734108,11
+E5E4060F7F,chatcmpl-ZCv6PrBMCZ6GAuIoYPsFKujs7lm5VFWT,1,"[""пиковая температура обжига""]","{""missing"": [""пиковая температура обжига""], ""probability"": 1}",1,"[""пиковая температура обжига""]",True,True,1,0,15,13,34.495003297316494,18
+E55F03A4BB,chatcmpl-sHPmJTu9bfd4SvDXjF1DDz0FaMQVwa7l,1,"[""дата начала реставрации""]","{""missing"": [], ""probability"": 0}",0,[],False,False,0,0,9,8,25.946462070164422,11
+E85A074C31,chatcmpl-ACVvXRlrEJKgzj7nOSAJYRGXdlWSM0OC,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,33.12914735513452,11
+EAC3025100,chatcmpl-G1l9IWxxv7OZJEXtgJ2y48mIpjwYenoC,0,[],"{""missing"": [""ширина полотна""], ""probability"": 1}",1,"[""ширина полотна""]",False,False,0,1,12,11,34.44009023303641,15
+E27EB9A234,chatcmpl-kYxfDhA81jIhCBUQkJvb7OSrSPhMYE61,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,24.973902272125628,11
+EA17F21EB8,chatcmpl-LRsTdVZQFHHXeDuGlnILRh1uXyS7BqPj,1,"[""номер пломбы""]","{""missing"": [""номер пломбы""], ""probability"": 1}",1,"[""номер пломбы""]",True,True,1,0,12,11,37.304153195722456,16
+E72D8E1A03,chatcmpl-lQ4DNvtPXcISqQ3n6XAr6IH2MrJnSqpE,1,"[""номер аудитории""]","{""missing"": [""номер аудитории""], ""probability"": 1}",1,"[""номер аудитории""]",True,True,1,0,12,9,24.122452993689194,14
+E26B506949,chatcmpl-bngU7hdZkhtLq9vwfxzorFBArYMTzeQB,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,31.37432074595585,11
+E251D6A34D,chatcmpl-Uj9ATJH2zcsx4eLHHPNv6Xp5bGKOmHop,1,"[""длина волны фильтра""]","{""missing"": [""длина волны фильтра""], ""probability"": 1}",1,"[""длина волны фильтра""]",True,True,1,0,12,11,37.16090672612412,16
+EDBBB538A6,chatcmpl-Aw2FfqeDvTBYfu4ozBnmPDEGknKsbdTQ,1,"[""доля всхожих семян""]","{""missing"": [""доля всхожих семян""], ""probability"": 1}",1,"[""доля всхожих семян""]",True,True,1,0,15,13,34.65031715231464,18
+EFF4B32546,chatcmpl-9hdDx38m6Ll05tfzQCMmIkXdUl7acmIx,1,"[""длительность экспозиции""]","{""missing"": [""длительность экспозиции""], ""probability"": 1}",1,"[""длительность экспозиции""]",True,True,1,0,12,11,37.05185778014909,16
+E09BB7617B,chatcmpl-kBaHRYhYC4VkrtF8p75y8g39qAgreYy6,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,23.192923375219753,11
+E6B8563C37,chatcmpl-tv8yKZqmHISu6gi4f0ajxXA3OP5YANCE,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,31.102167510053775,11
+E7B2BD1B11,chatcmpl-3B3A9k7eCjcZFiVcEzSat11VyjmI64rL,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,33.306909851517794,11
+EB3182CF65,chatcmpl-b34gvKKBIK07ldwjkLFjT2QEswQfukli,1,"[""код терминала""]","{""missing"": [""код терминала""], ""probability"": 1}",1,"[""код терминала""]",True,True,1,0,12,9,32.64125503114729,14
+EF0C3F09CF,chatcmpl-bjPb1VzOqQRm86gYsoLqryXe9vvat9It,1,"[""номер трамвайного маршрута""]","{""missing"": [""номер трамвайного маршрута""], ""probability"": 1}",1,"[""номер трамвайного маршрута""]",True,True,1,0,12,11,37.39193730119953,16
+E353D7A460,chatcmpl-b4N4tPWF7WgsuUWjzKsQIgBm1ux7DKWH,0,[],"{""missing"": [""площадь стеклопакета""], ""probability"": 1}",1,"[""площадь стеклопакета""]",False,False,0,1,15,12,32.685746971461256,17
+E3D75848E8,chatcmpl-BtDSedmRjI8xDNe7iWgwszRNyV04I5hC,1,"[""номер скважины""]","{""missing"": [""номер скважины""], ""probability"": 1}",1,"[""номер скважины""]",True,True,1,0,12,9,32.68310710757016,14
+E4A7E1F746,chatcmpl-BKrADzQUtnV0mcIWKZYn2XVciTONspyz,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,33.01572208685776,11
+EB8F209332,chatcmpl-ZyaFHh2AGUjxgDMbzhEDG2DJfGWwYHcM,1,"[""номер лесного квартала""]","{""missing"": [""номер лесного квартала""], ""probability"": 1}",1,"[""номер лесного квартала""]",True,True,1,0,12,11,35.15423922459792,15
+E0EA6BB151,chatcmpl-FnJ8IvYIOoU2StAW11GXppC4u9quou9s,1,"[""код филиала библиотеки""]","{""missing"": [""код филиала библиотеки""], ""probability"": 1}",1,"[""код филиала библиотеки""]",True,True,1,0,12,11,35.25808921303945,15
+EBB4D19AA1,chatcmpl-li3fJotO6BXGtYROTGx6vksrdE6dzTq7,1,"[""название звукозаписи""]","{""missing"": [""название звукозаписи""], ""probability"": 1}",1,"[""название звукозаписи""]",True,True,1,0,15,11,32.14930135549492,17
+E7564C70B4,chatcmpl-wdpKma50eisuGPRPilDEjfoIJskv6smQ,0,[],"{""missing"": [""номер лесного квартала""], ""probability"": 1}",1,"[""номер лесного квартала""]",False,False,0,1,12,11,35.09290847518806,15
+E4BD9DE9F5,chatcmpl-fO8FD62EesXkBIowT3QffcFoSQbD1uiF,1,"[""ширина полотна""]","{""missing"": [""ширина полотна""], ""probability"": 1}",1,"[""ширина полотна""]",True,True,1,0,12,11,35.37577921470824,15
+EFCF23FCC0,chatcmpl-aH9DyRBEvo1JBo0sdHqZClMakFnhSFdj,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,33.290277907239975,11
+E65A9AE1C5,chatcmpl-LHxh23iSAO0waMvVYXuvRDWjXr5qxLBT,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,33.370374448971695,11
+E460EE7BBF,chatcmpl-ZVDwZkuxb8DOfumEjEuQGgL9LhtRIqad,1,"[""полочный шифр""]","{""missing"": [""полочный шифр""], ""probability"": 1}",1,"[""полочный шифр""]",True,True,1,0,12,11,37.19029779511121,16
+E9E8E779DD,chatcmpl-nWbR95t0vRSVjq1n9cQH07ZYiyApDGTt,1,"[""толщина стеклопакета""]","{""missing"": [""толщина стеклопакета""], ""probability"": 1}",1,"[""толщина стеклопакета""]",True,True,1,0,15,12,32.4848032030016,17
+E38F8AD273,chatcmpl-U0d3CRSmYOOmBABohB0PmDmVs7FZqHkk,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,33.61909564632712,11
+E2807FC053,chatcmpl-0SdDboaU34QGkIEKxttMJep7pqYZDKTL,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,33.031862534600876,11
+E263CF1BD0,chatcmpl-RRkg46lumJEIvISnSZIEaBC0mNaTx1zu,1,"[""площадь стеклопакета""]","{""missing"": [""площадь стеклопакета""], ""probability"": 1}",1,"[""площадь стеклопакета""]",True,True,1,0,15,11,32.704320240703794,17
+E699D779E3,chatcmpl-5XHNWHkKKD7XVRujTXQxgoqY9FXhW4Nt,1,"[""номер ряда""]","{""missing"": [""номер ряда""], ""probability"": 1}",1,"[""номер ряда""]",True,True,1,0,12,9,23.81584853120334,14
+E6E99CE0E3,chatcmpl-OKRYynz2S0ic7cQvRwxx39KpPgvAZOtt,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,33.34767283265138,11
+E0AA264E36,chatcmpl-IGShAAloWSV1EnJeXWXOvUIGFg2sKP6Z,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,33.090230440364785,11
+ED0FDF9988,chatcmpl-DKgv8tMbMD5TYpmeKvP9woErcx9lDlVS,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,31.513829844227136,11
+EBA6A95EA7,chatcmpl-puO1lJTPK0t2pdjjSWPIkkg8FW8StsRZ,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,32.99132328197684,11
+E2C1F669DD,chatcmpl-9ga2qITaTEUht2UDNwhE7sZR1VpVe5p1,0,[],"{""missing"": [""дата начала реставрации""], ""probability"": 1}",1,"[""дата начала реставрации""]",False,False,0,1,12,11,37.407696508864376,16
+E92CB9707C,chatcmpl-AlDQ7shtGLzmD8cHVoNb8sKHapqzHlow,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,33.153640601274425,11
+E8A190DAE8,chatcmpl-fv3QtecJluAQUPscURJzlhmVbgTx9H8I,1,"[""стоимость реставрации""]","{""missing"": [], ""probability"": 0}",0,[],False,False,0,0,9,8,32.73011727201018,11
+EF5E49D297,chatcmpl-Da7qM8KTlk33q3KBFHdgAh1nS9lAtVzW,0,[],"{""missing"": [], ""probability"": 0}",0,[],True,True,0,0,9,8,33.45634114761941,11
+EC6A328A88,chatcmpl-RPEYnIoROAhObxbjocTqjDHA7H6oW4LA,0,[],"{""missing"": [""длина полотна""], ""probability"": 1}",1,"[""длина полотна""]",False,False,0,1,12,11,35.170930723315315,15
+EDC667DD5C,chatcmpl-arUhIPRFvyxyC9kPrd3cRZ1p1a4dJgFu,1,"[""вместимость сектора""]","{""missing"": [""вместимость сектора""], ""probability"": 1}",1,"[""вместимость сектора""]",True,True,1,0,12,11,37.50712635400726,16
